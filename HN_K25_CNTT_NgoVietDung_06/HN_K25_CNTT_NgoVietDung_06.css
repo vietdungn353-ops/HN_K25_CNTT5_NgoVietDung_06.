@@ -1,0 +1,107 @@
+*{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    
+}
+.introduction{
+    background-color: #2e8b57;
+    color: #ffffff;
+    text-align: center;
+}
+.introduction img{
+    margin: 0;
+    width: 100%;
+    height: 350px;
+}
+.navigation{
+    color: #ffffff;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 20px;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+.nva{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-weight: bold;
+}
+.navigation:hover{
+    text-decoration: underline;
+}
+.banner{
+    width: 900px;
+    padding-top: 40px;
+    background-color: #ffffff;
+    height: 150px;
+    border: 2px solid #eaeaea;
+    margin: auto;
+    padding-left: 20px;
+}
+.banner-introduction{
+    color: #2e8b57;
+    padding-left: 30px;
+    background-color: #ffffff;
+}
+.Content{
+    text-align: center;
+    padding-top: 40px;
+    background-color: #ffffff;
+    height: 1000px;
+    border: 2px solid #eaeaea;
+    
+    margin: auto;
+    width: 900px;
+}
+.pricetour{
+    margin: auto;
+    width: 900px;
+    background-color: #ffffff;
+    height: 170px;
+    border: 2px solid #eaeaea;
+    
+}
+.key{
+    padding: 5px 100px;
+}
+.pricetour th{
+    background-color: #dff0ea;
+}
+.tickets{
+    text-align: center;
+    padding-top: 40px;
+    background-color: #ffffff;
+    width: 900px;
+    border: 2px solid #eaeaea;
+    margin: auto;
+}
+button{
+    width: 850px;
+    color: white;
+    background-color: #2e8b57;
+    height: 50px;
+}
+.info{
+    padding-left: 25px;
+    justify-content: center;
+    display: block;
+    width: 850px;
+    height: 40px;
+    margin: 5px;
+}
+.tfoot{
+    width: 100%;
+    background-color: #2e8b57;
+    color: #ffffff;
+    text-align: center;
+    height: 60px;
+    font-size: 20px;
+}
+
+.picture:hover{
+    transition: all 0.1;
+    transform: scale(1.2);
+    
+}
